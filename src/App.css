@@ -1,24 +1,29 @@
 
 /* =========================================
-   1. GLOBAL STYLES & COLOUR SYSTEM
+   HARsha PRABHA — PROFESSIONAL PORTFOLIO
+   Theme: Midnight Navy + Teal
 ========================================= */
 
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 
+/* =========================================
+   1. GLOBAL STYLES & COLOUR SYSTEM
+========================================= */
+
 :root {
-  --background: #08080f;
-  --surface: #10101b;
-  --surface-light: #171725;
-  --border: rgba(255, 255, 255, 0.09);
+  --background: #0B1220;
+  --surface: #111C2E;
+  --surface-light: #17243A;
+  --border: rgba(148, 163, 184, 0.16);
 
-  --text: #f4f3ff;
-  --muted: #a3a1b8;
+  --text: #F1F5F9;
+  --muted: #A3B0C2;
 
-  --purple: #a78bfa;
-  --pink: #f472b6;
-  --blue: #60a5fa;
-  --green: #4ade80;
-  --orange: #fb923c;
+  --purple: #2DD4BF;
+  --pink: #5EEAD4;
+  --blue: #60A5FA;
+  --green: #34D399;
+  --orange: #FBBF24;
 
   --font-heading: "Space Grotesk", sans-serif;
   --font-body: "DM Sans", sans-serif;
@@ -62,15 +67,20 @@ textarea {
   font: inherit;
 }
 
+button {
+  cursor: pointer;
+}
+
 ::selection {
   background: var(--purple);
-  color: #08080f;
+  color: #07111F;
 }
 
 .portfolio {
   min-height: 100vh;
   overflow: hidden;
   position: relative;
+  background: var(--background);
 }
 
 .portfolio::before {
@@ -78,19 +88,23 @@ textarea {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: -1;
-
+  z-index: 0;
   background:
     radial-gradient(
       circle at 10% 10%,
-      rgba(124, 58, 237, 0.09),
+      rgba(45, 212, 191, 0.055),
       transparent 35%
     ),
     radial-gradient(
       circle at 90% 30%,
-      rgba(236, 72, 153, 0.06),
-      transparent 30%
+      rgba(96, 165, 250, 0.035),
+      transparent 35%
     );
+}
+
+.portfolio > * {
+  position: relative;
+  z-index: 1;
 }
 
 .section {
@@ -113,6 +127,7 @@ textarea {
   font-weight: 700;
   letter-spacing: 3px;
   margin-bottom: 18px;
+  text-transform: uppercase;
 }
 
 .section-heading h2 {
@@ -126,11 +141,10 @@ textarea {
 .section-heading h2 span {
   background: linear-gradient(
     90deg,
-    var(--purple),
-    var(--pink),
-    var(--blue)
+    #2DD4BF,
+    #5EEAD4,
+    #60A5FA
   );
-
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -141,8 +155,8 @@ textarea {
   margin-top: 18px;
   max-width: 600px;
   font-size: 15px;
+  line-height: 1.9;
 }
-
 
 /* =========================================
    2. NAVIGATION
@@ -160,9 +174,10 @@ textarea {
   align-items: center;
 
   padding: 18px 5%;
-  background: rgba(8, 8, 15, 0.82);
+  background: rgba(11, 18, 32, 0.92);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
 }
 
 .nav-logo,
@@ -175,7 +190,7 @@ textarea {
 
 .nav-logo span,
 .footer-logo span {
-  color: var(--pink);
+  color: var(--purple);
 }
 
 .nav-links {
@@ -192,7 +207,7 @@ textarea {
 }
 
 .nav-links a:hover {
-  color: var(--pink);
+  color: var(--purple);
 }
 
 .nav-contact {
@@ -201,25 +216,23 @@ textarea {
   gap: 10px;
 
   padding: 10px 20px;
-  border: 1px solid rgba(167, 139, 250, 0.5);
+  border: 1px solid rgba(45, 212, 191, 0.45);
   border-radius: 30px;
 
   font-size: 13px;
   color: var(--text);
-
   transition: all 0.3s ease;
 }
 
 .nav-contact:hover {
   background: var(--purple);
-  color: var(--background);
+  color: #07111F;
   border-color: var(--purple);
 }
 
 .nav-contact span {
-  color: var(--pink);
+  color: var(--purple);
 }
-
 
 /* =========================================
    3. HERO SECTION
@@ -250,8 +263,8 @@ textarea {
   border: 1px solid var(--border);
   border-radius: 40px;
 
-  background: rgba(255, 255, 255, 0.025);
-  color: #c5c3d5;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted);
 
   font-size: 12px;
   margin-bottom: 30px;
@@ -262,11 +275,11 @@ textarea {
   height: 8px;
   border-radius: 50%;
   background: var(--green);
-  box-shadow: 0 0 12px var(--green);
+  box-shadow: 0 0 12px rgba(52, 211, 153, 0.5);
 }
 
 .hero-intro {
-  color: var(--pink);
+  color: var(--purple);
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 5px;
@@ -278,16 +291,16 @@ textarea {
   line-height: 1.05;
   letter-spacing: -4px;
   font-weight: 700;
+  color: var(--text);
 }
 
 .hero h1 span {
   background: linear-gradient(
     90deg,
-    var(--purple),
-    var(--pink),
-    var(--orange)
+    #2DD4BF,
+    #5EEAD4,
+    #60A5FA
   );
-
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -299,10 +312,11 @@ textarea {
   font-size: clamp(24px, 3vw, 35px);
   line-height: 1.35;
   font-weight: 500;
+  color: var(--text);
 }
 
 .hero-content > h2 span {
-  color: var(--blue);
+  color: var(--purple);
 }
 
 .hero-description {
@@ -343,24 +357,25 @@ textarea {
 }
 
 .button-primary {
-  color: #08080f;
-  background: linear-gradient(110deg, var(--purple), var(--pink));
-  box-shadow: 0 8px 30px rgba(167, 139, 250, 0.15);
+  color: #07111F;
+  background: var(--purple);
+  box-shadow: 0 8px 25px rgba(45, 212, 191, 0.13);
 }
 
 .button-primary:hover {
-  box-shadow: 0 12px 40px rgba(244, 114, 182, 0.3);
+  background: #5EEAD4;
+  box-shadow: 0 12px 35px rgba(45, 212, 191, 0.22);
 }
 
 .button-secondary {
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.025);
+  background: var(--surface);
   color: var(--text);
 }
 
 .button-secondary:hover {
-  border-color: var(--blue);
-  color: var(--blue);
+  border-color: var(--purple);
+  color: var(--purple);
 }
 
 .hero-socials {
@@ -376,9 +391,8 @@ textarea {
 }
 
 .hero-socials a:hover {
-  color: var(--pink);
+  color: var(--purple);
 }
-
 
 /* =========================================
    4. HERO VISUAL
@@ -404,9 +418,8 @@ textarea {
 
   background: linear-gradient(
     135deg,
-    rgba(167, 139, 250, 0.5),
-    rgba(244, 114, 182, 0.35),
-    rgba(96, 165, 250, 0.35)
+    rgba(45, 212, 191, 0.35),
+    rgba(96, 165, 250, 0.25)
   );
 
   filter: blur(90px);
@@ -414,7 +427,7 @@ textarea {
 
 .visual-orbit {
   position: absolute;
-  border: 1px solid rgba(167, 139, 250, 0.25);
+  border: 1px solid rgba(45, 212, 191, 0.2);
   border-radius: 50%;
   transform: rotate(-25deg);
 }
@@ -427,7 +440,7 @@ textarea {
 .orbit-two {
   width: 300px;
   height: 360px;
-  border-color: rgba(244, 114, 182, 0.2);
+  border-color: rgba(96, 165, 250, 0.18);
 }
 
 .hero-visual-card {
@@ -438,15 +451,15 @@ textarea {
   padding: 45px 30px;
 
   text-align: center;
-  border: 1px solid rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(148, 163, 184, 0.2);
   border-radius: 24px;
 
-  background: rgba(20, 20, 35, 0.8);
+  background: rgba(17, 28, 46, 0.92);
   backdrop-filter: blur(20px);
 
   box-shadow:
-    0 30px 100px rgba(0, 0, 0, 0.4),
-    inset 0 0 30px rgba(167, 139, 250, 0.04);
+    0 30px 100px rgba(0, 0, 0, 0.3),
+    inset 0 0 30px rgba(45, 212, 191, 0.035);
 }
 
 .visual-symbol {
@@ -459,7 +472,7 @@ textarea {
   background: linear-gradient(
     135deg,
     var(--purple),
-    var(--pink),
+    #5EEAD4,
     var(--blue)
   );
 
@@ -473,14 +486,14 @@ textarea {
   height: 3px;
   margin: 20px auto;
   border-radius: 5px;
-
-  background: linear-gradient(90deg, var(--purple), var(--pink));
+  background: var(--purple);
 }
 
 .hero-visual-card p {
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 16px;
+  color: var(--text);
 }
 
 .visual-subtitle {
@@ -498,7 +511,7 @@ textarea {
   border: 1px solid var(--border);
   border-radius: 12px;
 
-  background: rgba(20, 20, 35, 0.9);
+  background: rgba(17, 28, 46, 0.95);
   backdrop-filter: blur(10px);
 
   font-family: var(--font-heading);
@@ -517,7 +530,7 @@ textarea {
 .tag-two {
   bottom: 80px;
   right: 10px;
-  color: var(--pink);
+  color: var(--purple);
 }
 
 .tag-three {
@@ -545,7 +558,6 @@ textarea {
   height: 1px;
   background: var(--purple);
 }
-
 
 /* =========================================
    5. ABOUT SECTION
@@ -581,7 +593,7 @@ textarea {
 }
 
 .text-link span {
-  color: var(--pink);
+  color: var(--purple);
   transition: transform 0.3s ease;
 }
 
@@ -612,25 +624,16 @@ textarea {
     border-color 0.3s ease;
 }
 
-.fact-card:nth-child(1) {
-  border-top: 2px solid var(--purple);
-}
-
-.fact-card:nth-child(2) {
-  border-top: 2px solid var(--pink);
-}
-
-.fact-card:nth-child(3) {
-  border-top: 2px solid var(--blue);
-}
-
+.fact-card:nth-child(1),
+.fact-card:nth-child(2),
+.fact-card:nth-child(3),
 .fact-card:nth-child(4) {
-  border-top: 2px solid var(--green);
+  border-top: 2px solid var(--purple);
 }
 
 .fact-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(167, 139, 250, 0.35);
+  border-color: rgba(45, 212, 191, 0.4);
 }
 
 .fact-number {
@@ -638,6 +641,7 @@ textarea {
   font-size: 38px;
   font-weight: 700;
   line-height: 1.2;
+  color: var(--text);
 }
 
 .fact-label {
@@ -645,7 +649,6 @@ textarea {
   font-size: 12px;
   margin-top: 8px;
 }
-
 
 /* =========================================
    6. SKILLS SECTION
@@ -674,24 +677,28 @@ textarea {
 
   transition:
     transform 0.3s ease,
-    border-color 0.3s ease;
+    border-color 0.3s ease,
+    background 0.3s ease;
 }
 
 .skill-card:hover {
   transform: translateY(-5px);
+  border-color: rgba(45, 212, 191, 0.45);
+  background: var(--surface-light);
 }
 
 .skill-number {
   font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 700;
-  color: var(--muted);
+  color: var(--purple);
 }
 
 .skill-card h3 {
   font-family: var(--font-heading);
   font-size: 19px;
   margin: 18px 0;
+  color: var(--text);
 }
 
 .skill-tags,
@@ -710,31 +717,18 @@ textarea {
   border: 1px solid var(--border);
   border-radius: 7px;
 
-  background: rgba(255, 255, 255, 0.025);
-  color: #c4c2d6;
+  background: rgba(148, 163, 184, 0.055);
+  color: #CBD5E1;
   font-size: 11px;
 }
 
-.skill-card.accent-purple:hover {
+.skill-card.accent-purple:hover,
+.skill-card.accent-pink:hover,
+.skill-card.accent-blue:hover,
+.skill-card.accent-orange:hover,
+.skill-card.accent-green:hover {
   border-color: var(--purple);
 }
-
-.skill-card.accent-pink:hover {
-  border-color: var(--pink);
-}
-
-.skill-card.accent-blue:hover {
-  border-color: var(--blue);
-}
-
-.skill-card.accent-orange:hover {
-  border-color: var(--orange);
-}
-
-.skill-card.accent-green:hover {
-  border-color: var(--green);
-}
-
 
 /* =========================================
    7. PROJECTS SECTION
@@ -767,32 +761,23 @@ textarea {
   transition:
     transform 0.35s ease,
     border-color 0.35s ease,
-    box-shadow 0.35s ease;
+    box-shadow 0.35s ease,
+    background 0.35s ease;
 }
 
 .project-card:hover {
   transform: translateY(-7px);
+  background: var(--surface-light);
+  border-color: rgba(45, 212, 191, 0.5);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
 }
 
-.project-card.accent-purple:hover {
-  border-color: rgba(167, 139, 250, 0.6);
-}
-
-.project-card.accent-pink:hover {
-  border-color: rgba(244, 114, 182, 0.6);
-}
-
-.project-card.accent-blue:hover {
-  border-color: rgba(96, 165, 250, 0.6);
-}
-
-.project-card.accent-orange:hover {
-  border-color: rgba(251, 146, 60, 0.6);
-}
-
+.project-card.accent-purple:hover,
+.project-card.accent-pink:hover,
+.project-card.accent-blue:hover,
+.project-card.accent-orange:hover,
 .project-card.accent-green:hover {
-  border-color: rgba(74, 222, 128, 0.6);
+  border-color: rgba(45, 212, 191, 0.55);
 }
 
 .project-top {
@@ -817,6 +802,7 @@ textarea {
 
   color: var(--muted);
   font-size: 10px;
+  background: rgba(148, 163, 184, 0.04);
 }
 
 .project-card h3 {
@@ -824,6 +810,7 @@ textarea {
   font-size: 23px;
   line-height: 1.4;
   margin-bottom: 15px;
+  color: var(--text);
 }
 
 .project-card > p {
@@ -839,8 +826,9 @@ textarea {
 
 .project-tech span {
   color: var(--purple);
+  border-color: rgba(45, 212, 191, 0.16);
+  background: rgba(45, 212, 191, 0.045);
 }
-
 
 /* =========================================
    8. EXPERIENCE SECTION
@@ -869,12 +857,14 @@ textarea {
 
   transition:
     transform 0.3s ease,
-    border-color 0.3s ease;
+    border-color 0.3s ease,
+    background 0.3s ease;
 }
 
 .experience-card:hover {
   transform: translateX(5px);
-  border-color: rgba(167, 139, 250, 0.4);
+  border-color: rgba(45, 212, 191, 0.4);
+  background: var(--surface-light);
 }
 
 .experience-period {
@@ -888,10 +878,11 @@ textarea {
   font-family: var(--font-heading);
   font-size: 21px;
   margin-bottom: 5px;
+  color: var(--text);
 }
 
 .experience-details h4 {
-  color: var(--pink);
+  color: var(--purple);
   font-size: 13px;
   font-weight: 500;
   margin-bottom: 15px;
@@ -911,9 +902,8 @@ textarea {
 }
 
 .experience-link:hover {
-  color: var(--pink);
+  color: var(--purple);
 }
-
 
 /* =========================================
    9. RESEARCH SECTION
@@ -943,16 +933,18 @@ textarea {
 
   transition:
     transform 0.3s ease,
-    border-color 0.3s ease;
+    border-color 0.3s ease,
+    background 0.3s ease;
 }
 
 .research-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(167, 139, 250, 0.5);
+  border-color: rgba(45, 212, 191, 0.45);
+  background: var(--surface-light);
 }
 
 .research-conference {
-  color: var(--pink);
+  color: var(--purple);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -963,6 +955,7 @@ textarea {
   font-size: 21px;
   line-height: 1.5;
   margin: 25px 0 15px;
+  color: var(--text);
 }
 
 .research-card p {
@@ -980,9 +973,8 @@ textarea {
 }
 
 .research-card a:hover {
-  color: var(--pink);
+  color: var(--purple);
 }
-
 
 /* =========================================
    10. CERTIFICATES SECTION
@@ -1012,12 +1004,14 @@ textarea {
 
   transition:
     transform 0.3s ease,
-    border-color 0.3s ease;
+    border-color 0.3s ease,
+    background 0.3s ease;
 }
 
 .certificate-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(167, 139, 250, 0.5);
+  border-color: rgba(45, 212, 191, 0.45);
+  background: var(--surface-light);
 }
 
 .certificate-icon {
@@ -1029,7 +1023,7 @@ textarea {
   height: 40px;
   flex-shrink: 0;
 
-  background: rgba(167, 139, 250, 0.12);
+  background: rgba(45, 212, 191, 0.1);
   border-radius: 10px;
 
   color: var(--purple);
@@ -1040,6 +1034,7 @@ textarea {
   font-family: var(--font-heading);
   font-size: 14px;
   line-height: 1.5;
+  color: var(--text);
 }
 
 .certificate-card p {
@@ -1050,9 +1045,8 @@ textarea {
 
 .certificate-arrow {
   margin-left: auto;
-  color: var(--pink);
+  color: var(--purple);
 }
-
 
 /* =========================================
    11. EDUCATION SECTION
@@ -1072,6 +1066,12 @@ textarea {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 16px;
+
+  transition: border-color 0.3s ease;
+}
+
+.education-card:hover {
+  border-color: rgba(45, 212, 191, 0.4);
 }
 
 .education-period {
@@ -1084,6 +1084,7 @@ textarea {
   font-family: var(--font-heading);
   font-size: 22px;
   margin: 10px 0;
+  color: var(--text);
 }
 
 .education-card p {
@@ -1107,9 +1108,8 @@ textarea {
 .education-score strong {
   font-family: var(--font-heading);
   font-size: 38px;
-  color: var(--green);
+  color: var(--purple);
 }
-
 
 /* =========================================
    12. CONTACT SECTION
@@ -1140,16 +1140,7 @@ textarea {
   font-size: clamp(18px, 3vw, 28px);
   font-weight: 600;
 
-  background: linear-gradient(
-    90deg,
-    var(--purple),
-    var(--pink),
-    var(--blue)
-  );
-
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--purple);
 
   overflow-wrap: anywhere;
   transition: opacity 0.3s ease;
@@ -1174,6 +1165,7 @@ textarea {
 
   font-size: 13px;
   color: var(--muted);
+  background: var(--surface);
 
   transition:
     background 0.3s ease,
@@ -1182,11 +1174,10 @@ textarea {
 }
 
 .contact-links a:hover {
-  color: var(--text);
+  color: var(--purple);
   border-color: var(--purple);
-  background: rgba(167, 139, 250, 0.08);
+  background: rgba(45, 212, 191, 0.07);
 }
-
 
 /* =========================================
    13. FOOTER
@@ -1200,7 +1191,7 @@ textarea {
 
   padding: 25px 5%;
   border-top: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.015);
+  background: #080F1C;
 }
 
 .footer-logo {
@@ -1212,9 +1203,57 @@ textarea {
   font-size: 12px;
 }
 
+/* =========================================
+   14. APPROACH SECTION
+========================================= */
+
+.approach-section {
+  border-top: 1px solid var(--border);
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.approach-card {
+  padding: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-5px);
+  background: var(--surface-light);
+  border-color: var(--purple);
+}
+
+.approach-card h3 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  margin-bottom: 15px;
+  color: var(--text);
+}
+
+.approach-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.approach-number {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--purple);
+  font-size: 13px;
+  font-weight: 700;
+}
 
 /* =========================================
-   14. RESPONSIVE — TABLETS
+   15. RESPONSIVE — TABLETS
 ========================================= */
 
 @media (max-width: 1100px) {
@@ -1257,10 +1296,7 @@ textarea {
     width: 240px;
   }
 
-  .skills-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
+  .skills-grid,
   .certificates-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1272,11 +1308,14 @@ textarea {
   .experience-link {
     grid-column: 2;
   }
+
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-
 /* =========================================
-   15. RESPONSIVE — MOBILE
+   16. RESPONSIVE — MOBILE
 ========================================= */
 
 @media (max-width: 768px) {
@@ -1416,17 +1455,16 @@ textarea {
     gap: 40px;
   }
 
-  .skills-grid {
+  .skills-grid,
+  .projects-grid,
+  .research-grid,
+  .certificates-grid {
     grid-template-columns: 1fr;
   }
 
   .skill-card {
     min-height: auto;
     padding: 25px;
-  }
-
-  .projects-grid {
-    grid-template-columns: 1fr;
   }
 
   .project-card {
@@ -1452,17 +1490,9 @@ textarea {
     grid-column: auto;
   }
 
-  .research-grid {
-    grid-template-columns: 1fr;
-  }
-
   .research-card {
     min-height: auto;
     padding: 25px;
-  }
-
-  .certificates-grid {
-    grid-template-columns: 1fr;
   }
 
   .education-card {
@@ -1471,6 +1501,10 @@ textarea {
 
   .education-card h3 {
     font-size: 18px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
   }
 
   .contact-section {
@@ -1486,9 +1520,8 @@ textarea {
   }
 }
 
-
 /* =========================================
-   16. RESPONSIVE — SMALL MOBILE
+   17. RESPONSIVE — SMALL MOBILE
 ========================================= */
 
 @media (max-width: 400px) {
@@ -1542,9 +1575,8 @@ textarea {
   }
 }
 
-
 /* =========================================
-   17. ACCESSIBILITY
+   18. ACCESSIBILITY
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
