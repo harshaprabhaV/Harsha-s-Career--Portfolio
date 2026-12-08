@@ -20,14 +20,8 @@ const skills = [
     title: "AI & Machine Learning",
     color: "pink",
     items: [
-      "ANN",
-      "RNN",
-      "LSTM",
-      "Transformers",
-      "BERT",
-      "Classification",
-      "Regression",
-      "Clustering",
+      "ANN", "RNN", "LSTM", "Transformers",
+      "BERT", "Classification", "Regression", "Clustering",
     ],
   },
   {
@@ -39,15 +33,8 @@ const skills = [
     title: "Libraries & Frameworks",
     color: "orange",
     items: [
-      "PyTorch",
-      "LangChain",
-      "NumPy",
-      "Pandas",
-      "Matplotlib",
-      "Seaborn",
-      "Flask",
-      "FastAPI",
-      "Streamlit",
+      "PyTorch", "LangChain", "NumPy", "Pandas",
+      "Matplotlib", "Seaborn", "Flask", "FastAPI", "Streamlit",
     ],
   },
   {
@@ -63,7 +50,7 @@ const projects = [
     title: "AI Healthcare Platform",
     category: "Healthcare AI",
     description:
-      "A healthcare platform for disease prediction and heart disease risk assessment using machine learning. Includes medical information retrieval using TF-IDF and cosine similarity.",
+      "Explored how machine learning can support healthcare-related decision-making through disease prediction and heart disease risk assessment. The platform also includes a medical information retrieval feature using TF-IDF and cosine similarity to surface relevant information.",
     technologies: ["Python", "Machine Learning", "NLP"],
     color: "purple",
   },
@@ -72,7 +59,7 @@ const projects = [
     title: "AI Career Assistant",
     category: "Career Intelligence",
     description:
-      "A career guidance platform offering resume analysis, job recommendations, skill-gap identification, career roadmaps, and mock interview feedback.",
+      "Designed as an end-to-end career support platform that brings together resume analysis, job matching, skill-gap identification, learning roadmaps and mock-interview feedback. The goal is to help users understand their next steps instead of relying on a single resume score.",
     technologies: ["Python", "Streamlit", "FastAPI"],
     color: "pink",
   },
@@ -81,7 +68,7 @@ const projects = [
     title: "Disaster Classification Using Mamba",
     category: "Research & Deep Learning",
     description:
-      "A hierarchical text classification system that categorizes emergency messages into relevant disaster-response categories using the Mamba State Space Model.",
+      "Developed a hierarchical text-classification approach for disaster-related messages using the Mamba State Space Model. The work focuses on organising short, urgent messages into meaningful response categories so that emergency information can be analysed more systematically.",
     technologies: ["PyTorch", "Mamba", "NLP"],
     color: "orange",
   },
@@ -90,7 +77,7 @@ const projects = [
     title: "Premium Restaurant & Recipe Management",
     category: "Full Stack Development",
     description:
-      "A restaurant platform featuring food ordering, table reservations, and recipe exploration, with responsive frontend components and backend APIs.",
+      "Built a full-stack restaurant experience that brings food ordering, table reservations and recipe exploration together. The project combines responsive React interfaces with Flask-based backend APIs and SQL data handling.",
     technologies: ["React.js", "Flask", "SQL"],
     color: "green",
   },
@@ -99,7 +86,7 @@ const projects = [
     title: "MCP Sentinel",
     category: "AI Security",
     description:
-      "An intelligent MCP server security scanner that analyzes tool descriptions, input schemas, and manifests to identify potentially unsafe behavior using BERT-BiGRU-Attention and rule-based detection.",
+      "Designed an intelligent security-scanning workflow for Model Context Protocol servers. It examines tool descriptions, input schemas and manifests, combining rule-based checks with a BERT-BiGRU-Attention approach to help flag potentially unsafe tool behaviour.",
     technologies: ["PyTorch", "BERT", "FastAPI", "Streamlit"],
     color: "blue",
   },
@@ -108,7 +95,7 @@ const projects = [
     title: "NexaCore ERP",
     category: "Enterprise AI",
     description:
-      "An AI-powered ERP prototype bringing sales, inventory, procurement, finance, and HR analytics into a unified dashboard with selected machine-learning predictions.",
+      "Conceptualised an AI-enabled ERP workspace that brings sales, inventory, procurement, finance and HR information into one dashboard. The prototype explores how machine-learning predictions can complement operational reporting and help teams spot useful patterns.",
     technologies: ["Python", "Scikit-learn", "FastAPI", "Streamlit"],
     color: "pink",
   },
@@ -117,7 +104,7 @@ const projects = [
     title: "ChangeRadar AI",
     category: "Document Intelligence",
     description:
-      "A document comparison system that extracts text from uploaded files, calculates similarity, and highlights differences. Legal-BERT clause classification was trained separately for future integration.",
+      "Built a document-intelligence workflow that extracts text from uploaded files, compares document versions, calculates similarity and highlights changes. A Legal-BERT clause-classification model was trained separately as a foundation for future integration into the workflow.",
     technologies: ["Python", "FastAPI", "SQLite", "Legal-BERT"],
     color: "orange",
   },
@@ -126,17 +113,19 @@ const projects = [
     title: "ClientIQ",
     category: "Customer Intelligence",
     description:
-      "An AI-powered CRM concept focused on customer intelligence, churn prediction, lead conversion, customer lifetime value, and revenue growth.",
+      "Explored an AI-driven CRM concept centred on turning customer data into actionable insights. Its planned analytical areas include churn prediction, lead conversion, customer lifetime value and revenue trends.",
     technologies: ["Python", "PyTorch", "Scikit-learn", "FastAPI"],
     color: "purple",
   },
   {
     number: "09",
-  title: "AI Research Paper Generator",
-  description:
-    "An AI-powered tool that uses scientific research data to help generate research paper drafts.",
-  technologies: ["Python", "PyTorch", "Hugging Face Transformers"],
-}
+    title: "AI Research Paper Generator",
+    category: "Research Intelligence",
+    description:
+      "Explored a research-writing assistant that uses a scientific-paper collection to support the drafting process. The project focuses on using research data and language-model tooling to help organise source material and develop structured first drafts.",
+    technologies: ["Python", "PyTorch", "Hugging Face Transformers"],
+    color: "blue",
+  },
 ];
 
 const experience = [
@@ -146,7 +135,7 @@ const experience = [
     period: "Jun 2026 – Aug 2026",
     color: "purple",
     description:
-      "Worked on machine learning projects, model development, data analysis, and visualization using Python and data science libraries. Gained hands-on experience in deep learning, GitHub, and model deployment.",
+      "Worked on machine learning projects involving model development, data analysis and visualisation using Python and data science libraries. Gained practical exposure to deep learning workflows, GitHub and model deployment, while learning how to approach technical problems through experimentation and evaluation.",
     link: "https://drive.google.com/file/d/1vCcQ3XQpgRGSkKDIKG68AE1hzBJChRFh/view?usp=drive_link",
   },
   {
@@ -155,7 +144,7 @@ const experience = [
     period: "May 2025 – Jun 2025",
     color: "pink",
     description:
-      "Developed responsive web interfaces using HTML and CSS, with Flask for backend development. Integrated APIs, debugged application issues, and implemented features to improve functionality and user experience.",
+      "Developed responsive web interfaces using HTML and CSS, with Flask for backend development. Worked on API integration, debugging and feature implementation, gaining experience in connecting frontend components with backend functionality.",
     link: "https://drive.google.com/file/d/1JWxNaevVHnL3ZokmiMjrWfFZrEcVUjc6/view?usp=drive_link",
   },
   {
@@ -164,7 +153,7 @@ const experience = [
     period: "Dec 2024 – Jan 2025",
     color: "blue",
     description:
-      "Built interactive web components using React.js, JavaScript, HTML, and CSS. Improved frontend performance and cross-browser compatibility while resolving technical issues.",
+      "Created interactive web components using React.js, JavaScript, HTML and CSS. Worked on improving frontend functionality, resolving interface issues and making web experiences more consistent across browsers.",
     link: "https://drive.google.com/file/d/178johsiVTLLiAlcmzJ9SBZB81ypdQvOt/view?usp=drive_link",
   },
 ];
@@ -175,7 +164,7 @@ const publications = [
       "Improving Disaster Response Through Hierarchical Classification of Emergency Text Data",
     conference: "IEEE ICCCES 2026",
     description:
-      "Published research on a Mamba-based disaster message classification system that categorizes emergency requests such as ambulance, fire, food, medical aid, boats, and rescue support.",
+      "Published research on a Mamba-based disaster message classification system. The work explores how emergency requests involving ambulance, fire, food, medical aid, boats and rescue support can be organised into relevant categories.",
     link: "https://drive.google.com/file/d/1KUeWrcBuIthxapjOZTAZysOTXfvm4kbW/view?usp=drive_link",
     color: "purple",
   },
@@ -184,7 +173,7 @@ const publications = [
       "Comparative Study of Transformer Encoder and Mamba State Space Model for Efficient Text Classification",
     conference: "IEEE ICETEA 2026",
     description:
-      "Presented research comparing Transformer Encoder and Mamba State Space Model approaches for efficient text classification.",
+      "Research comparing Transformer Encoder and Mamba State Space Model approaches for efficient text classification, with an emphasis on understanding their approaches to processing and representing textual information.",
     link: "https://drive.google.com/file/d/1QPS8BBnb3wBCdUBPdWu9sCx67PkXon6S/view?usp=drive_link",
     color: "pink",
   },
@@ -198,20 +187,28 @@ const certificates = [
     color: "orange",
   },
   {
-   
-   title: `Python for Data Science,
-    Demystifying Networking,
-    Data Mining for Decision Making`,
-   issuer: "NPTEL",
-   link: "https://drive.google.com/file/d/1BgxF7i51zm33azez8xIMt6PoFHk9FcL0/view?usp=drive_link",
-   color: "blue",
-
+    title: "Python for Data Science",
+    issuer: "NPTEL",
+    link: "https://drive.google.com/file/d/1BgxF7i51zm33azez8xIMt6PoFHk9FcL0/view?usp=drive_link",
+    color: "blue",
+  },
+  {
+    title: "Demystifying Networking",
+    issuer: "NPTEL",
+    link: "https://drive.google.com/file/d/1BgxF7i51zm33azez8xIMt6PoFHk9FcL0/view?usp=drive_link",
+    color: "green",
+  },
+  {
+    title: "Data Mining for Decision Making",
+    issuer: "NPTEL",
+    link: "https://drive.google.com/file/d/1BgxF7i51zm33azez8xIMt6PoFHk9FcL0/view?usp=drive_link",
+    color: "purple",
   },
   {
     title: "5G Communication",
     issuer: "DADB",
     link: "https://drive.google.com/file/d/1Hnl5r7AeKOb9JV3HNaaWn1BeN4dCjXGw/view?usp=drive_link",
-    color: "green",
+    color: "pink",
   },
 ];
 
@@ -233,15 +230,16 @@ function App() {
     { label: "Projects", id: "projects" },
     { label: "Experience", id: "experience" },
     { label: "Research", id: "research" },
+    { label: "Certifications", id: "certificates" },
+    { label: "Education", id: "education" },
     { label: "Contact", id: "contact" },
   ];
 
   return (
     <div className="portfolio">
-      {/* Navigation */}
       <header className="navbar">
         <a href="#home" className="nav-logo">
-         Harsha's Career<span>.</span>
+          Harsha Prabha<span>.</span>
         </a>
 
         <nav className="nav-links">
@@ -252,21 +250,18 @@ function App() {
           ))}
         </nav>
 
-        <a
-          className="nav-contact"
-          href={`mailto:${profile.email}`}
-        >
+        <a className="nav-contact" href={`mailto:${profile.email}`}>
           Let's Talk <span>↗</span>
         </a>
       </header>
 
       <main>
-        {/* Hero */}
+        {/* HERO */}
         <section id="home" className="hero section">
           <div className="hero-content">
             <div className="availability">
               <span className="availability-dot"></span>
-              AI/ML Engineer · Open to Opportunities
+              Early-career AI/ML Developer · Open to Opportunities
             </div>
 
             <p className="hero-intro">Hello, I'm</p>
@@ -278,21 +273,24 @@ function App() {
             </h1>
 
             <h2>
-              Building intelligent systems
+              Turning ideas into
               <br />
-              <span>that make a difference.</span>
+              <span>practical AI solutions.</span>
             </h2>
 
             <p className="hero-description">
-              AI/ML Engineer with a passion for machine learning,
-              natural language processing, and building practical
-              software applications.
+              I work across machine learning, deep learning and natural
+              language processing, with a focus on turning technical ideas
+              into useful, well-structured software. I enjoy learning how
+              models work, experimenting with data and building applications
+              around them.
             </p>
 
             <div className="hero-actions">
               <a href="#projects" className="button button-primary">
                 Explore My Work <span>↘</span>
               </a>
+
               <a href="#contact" className="button button-secondary">
                 Get In Touch
               </a>
@@ -333,25 +331,47 @@ function App() {
           </a>
         </section>
 
-        {/* About */}
+        {/* ABOUT */}
         <section id="about" className="section about-section">
           <SectionHeading
             label="01 / ABOUT ME"
-            title="Curious mind. Builder's heart."
-            description="A little about who I am and what drives me."
+            title="Curious by nature. Practical by approach."
+            description="A little about my background, interests and the way I approach technology."
           />
 
           <div className="about-grid">
             <div className="about-text">
               <p>
-                I'm an Information Technology graduate from St. Joseph's
-                College of Engineering, passionate about building
-                intelligent applications that solve real-world problems.
+                I'm a B.Tech Information Technology graduate from St.
+                Joseph's College of Engineering. My interest in technology
+                has grown through hands-on projects, internships and
+                research, especially in areas where machine learning can
+                help make complex information easier to understand and use.
               </p>
+
               <p>
-                My interests span machine learning, deep learning, NLP,
-                and full-stack development. I enjoy exploring new
-                technologies and turning ideas into working prototypes.
+                I enjoy the process behind building a solution: understanding
+                the problem, exploring the data, choosing an approach,
+                testing the model and then thinking about how someone would
+                use the final application.
+              </p>
+
+              <p>
+                My main areas of interest are machine learning, deep
+                learning, NLP and Generative AI. I've worked with approaches
+                such as neural networks, LSTMs, Transformers, BERT and the
+                Mamba State Space Model, and I use tools such as PyTorch,
+                FastAPI and Streamlit to experiment with and develop
+                applications.
+              </p>
+
+              <p>
+                I also value the engineering side of AI: building clear
+                APIs, connecting model workflows to usable interfaces,
+                debugging issues and documenting what I learn. I'm
+                continuing to strengthen these skills and looking forward
+                to contributing to a team where I can learn, take ownership
+                and build dependable products.
               </p>
 
               <a
@@ -369,28 +389,72 @@ function App() {
                 <span className="fact-number">8.45</span>
                 <span className="fact-label">CGPA</span>
               </div>
+
               <div className="fact-card">
                 <span className="fact-number">09</span>
-                <span className="fact-label">Projects</span>
+                <span className="fact-label">Featured Projects</span>
               </div>
+
               <div className="fact-card">
                 <span className="fact-number">03</span>
                 <span className="fact-label">Internships</span>
               </div>
+
               <div className="fact-card">
                 <span className="fact-number">02</span>
-                <span className="fact-label">Research Papers</span>
+                <span className="fact-label">Research Publications</span>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Skills */}
+        {/* PROFESSIONAL APPROACH */}
+        <section className="section approach-section">
+          <SectionHeading
+            label="MY APPROACH"
+            title="How I turn ideas into working solutions."
+            description="I enjoy the complete problem-solving process — not just choosing a model, but understanding the need behind it and thinking through how the solution will be used."
+          />
+
+          <div className="approach-grid">
+            <article className="approach-card">
+              <span className="approach-index">01</span>
+              <h3>Start with the problem</h3>
+              <p>
+                I begin by understanding the objective, the available data
+                and the people who may use the solution. A clear problem
+                statement helps guide the technical decisions that follow.
+              </p>
+            </article>
+
+            <article className="approach-card">
+              <span className="approach-index">02</span>
+              <h3>Experiment with purpose</h3>
+              <p>
+                I explore suitable methods, build small experiments and
+                evaluate results. I'm especially interested in understanding
+                why an approach works and where it can be improved.
+              </p>
+            </article>
+
+            <article className="approach-card">
+              <span className="approach-index">03</span>
+              <h3>Build for real use</h3>
+              <p>
+                I look beyond the model itself by considering APIs,
+                interfaces, data flow and usability — the pieces that help
+                turn an experiment into an application.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        {/* SKILLS */}
         <section id="skills" className="section skills-section">
           <SectionHeading
             label="02 / SKILLS"
-            title="My technical "
-            description="Technologies and concepts I use to build, learn, and experiment."
+            title="Tools I work with."
+            description="A practical toolkit across programming, machine learning, language technologies and application development."
           />
 
           <div className="skills-grid">
@@ -402,6 +466,7 @@ function App() {
                 <span className="skill-number">
                   {String(index + 1).padStart(2, "0")}
                 </span>
+
                 <h3>{skill.title}</h3>
 
                 <div className="skill-tags">
@@ -414,12 +479,12 @@ function App() {
           </div>
         </section>
 
-        {/* Projects */}
+        {/* PROJECTS */}
         <section id="projects" className="section projects-section">
           <SectionHeading
             label="03 / SELECTED WORK"
             title="Projects that matter."
-            description="Eight projects exploring AI, machine learning, security, and full-stack development."
+            description="A selection of projects exploring applied AI, language technologies, document intelligence, security and full-stack product development."
           />
 
           <div className="projects-grid">
@@ -430,7 +495,9 @@ function App() {
               >
                 <div className="project-top">
                   <span className="project-number">{project.number}</span>
-                  <span className="project-category">{project.category}</span>
+                  <span className="project-category">
+                    {project.category}
+                  </span>
                 </div>
 
                 <h3>{project.title}</h3>
@@ -444,14 +511,20 @@ function App() {
               </article>
             ))}
           </div>
+
+          <p className="projects-note">
+            Each project represents a learning milestone — from exploring
+            model architectures to connecting AI workflows with usable
+            applications.
+          </p>
         </section>
 
-        {/* Experience */}
+        {/* EXPERIENCE */}
         <section id="experience" className="section experience-section">
           <SectionHeading
             label="04 / EXPERIENCE"
             title="Where I've grown."
-            description="Professional experiences that shaped my development journey."
+            description="Three internships that helped me build practical experience across AI/ML, backend development and frontend engineering."
           />
 
           <div className="experience-list">
@@ -481,12 +554,12 @@ function App() {
           </div>
         </section>
 
-        {/* Research */}
+        {/* RESEARCH */}
         <section id="research" className="section research-section">
           <SectionHeading
             label="05 / RESEARCH"
             title="Exploring what's next."
-            description="Research contributions in efficient text classification and disaster response."
+            description="Research work exploring efficient language modelling and the use of AI for analysing emergency-related text."
           />
 
           <div className="research-grid">
@@ -510,12 +583,12 @@ function App() {
           </div>
         </section>
 
-        {/* Certificates */}
+        {/* CERTIFICATIONS */}
         <section id="certificates" className="section certificates-section">
           <SectionHeading
             label="06 / CERTIFICATIONS"
             title="Always learning."
-            description="Professional certifications and continuous learning."
+            description="Selected certifications and courses that complement my hands-on learning."
           />
 
           <div className="certificates-grid">
@@ -528,21 +601,24 @@ function App() {
                 key={certificate.title}
               >
                 <span className="certificate-icon">✦</span>
+
                 <div>
                   <h3>{certificate.title}</h3>
                   <p>{certificate.issuer}</p>
                 </div>
+
                 <span className="certificate-arrow">↗</span>
               </a>
             ))}
           </div>
         </section>
 
-        {/* Education */}
+        {/* EDUCATION */}
         <section id="education" className="section education-section">
           <SectionHeading
             label="07 / EDUCATION"
             title="My academic foundation."
+            description="The academic journey that built my foundation in technology and problem-solving."
           />
 
           <div className="education-card">
@@ -551,6 +627,7 @@ function App() {
               <h3>St. Joseph's College of Engineering</h3>
               <p>B.Tech · Information Technology</p>
             </div>
+
             <div className="education-score">
               <span>CGPA</span>
               <strong>8.45</strong>
@@ -558,18 +635,15 @@ function App() {
           </div>
         </section>
 
-        {/* Contact */}
+        {/* CONTACT */}
         <section id="contact" className="section contact-section">
           <SectionHeading
             label="08 / CONTACT"
             title="Let's build something meaningful."
-            description="Have an opportunity, a project idea, or just want to connect? I'd love to hear from you."
+            description="I'm open to entry-level opportunities in AI/ML, NLP and Python development. If you're building something interesting or think my experience could be a fit, feel free to reach out."
           />
 
-          <a
-            href={`mailto:${profile.email}`}
-            className="contact-email"
-          >
+          <a href={`mailto:${profile.email}`} className="contact-email">
             {profile.email} ↗
           </a>
 
@@ -577,9 +651,11 @@ function App() {
             <a href={profile.linkedin} target="_blank" rel="noreferrer">
               LinkedIn ↗
             </a>
+
             <a href={profile.github} target="_blank" rel="noreferrer">
               GitHub ↗
             </a>
+
             <a href={`tel:${profile.phone.replace(/\s/g, "")}`}>
               Phone ↗
             </a>
@@ -589,9 +665,10 @@ function App() {
 
       <footer className="footer">
         <a href="#home" className="footer-logo">
-          Harsha's Career<span>.</span>
+          Harsha Prabha<span>.</span>
         </a>
-        <p>Designed & built with React and CSS.</p>
+
+        <p>Designed and developed with React.js and CSS.</p>
         <p>© {new Date().getFullYear()} Harsha Prabha V S</p>
       </footer>
     </div>
